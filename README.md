@@ -1,0 +1,3 @@
+# logoslate-releases
+
+RELEASES PAGE OF THE LOGOSLATE APP
